@@ -124,35 +124,126 @@ style="width: 250px; height: 250px; border-radius: 50%; border: 4px solid white;
     </div>
 </section>
 
+<!-- === RESEARCH WORKFLOW PIPELINE SECTION === -->
 <section id="workflow">
-    <h2>Research Pipeline</h2>
-        <div class="pipeline-container">
-            <div class="pipeline-step">
-            <i class="fas fa-seedling"></i>
-            <span>Endophytic Fungi<br>Isolation</span>
+    <h2>Research Workflow Pipeline</h2>
+    <p style="color: #475569; margin-bottom: 20px;">
+        An integrated experimental and computational workflow from identifying research gaps to mechanistic publication.
+    </p>
+
+    <div class="wf-grid">
+        <!-- Step 1 -->
+        <div class="wf-card">
+            <div class="wf-badge">01</div>
+            <div class="wf-icon"><i class="fas fa-search"></i></div>
+            <h3>Research Gap Identification</h3>
+            <p>Systematic literature review &amp; problem formulation.</p>
         </div>
-    <i class="fas fa-arrow-right pipeline-arrow"></i>
-    <div class="pipeline-step">
-        <i class="fas fa-vial"></i>
-        <span>Metabolite<br>Extraction</span>
+
+        <!-- Step 2 -->
+        <div class="wf-card">
+            <div class="wf-badge">02</div>
+            <div class="wf-icon"><i class="fas fa-seedling"></i></div>
+            <h3>Study Selection &amp; Extraction</h3>
+            <p>Sample selection, isolation &amp; secondary metabolite extraction.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="wf-card">
+            <div class="wf-badge">03</div>
+            <div class="wf-icon"><i class="fas fa-vials"></i></div>
+            <h3>In Vitro Bioassays</h3>
+            <p>Antioxidant, TPC, TFC, TTC &amp; Antibacterial (Disk diffusion, MIC, MBC).</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="wf-card">
+            <div class="wf-badge">04</div>
+            <div class="wf-icon"><i class="fas fa-paw"></i></div>
+            <h3>In Vivo Evaluation</h3>
+            <p>Therapeutic &amp; pharmacological assessment in animal models.</p>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="wf-card">
+            <div class="wf-badge">05</div>
+            <div class="wf-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>In Silico Studies</h3>
+            <p>Screening, DFT, Network Pharmacology, Docking &amp; MD Simulations.</p>
+        </div>
+
+        <!-- Step 6 -->
+        <div class="wf-card">
+            <div class="wf-badge">06</div>
+            <div class="wf-icon"><i class="fas fa-chart-bar"></i></div>
+            <h3>Statistical Analysis</h3>
+            <p>Hypothesis testing, data modeling &amp; visual representation.</p>
+        </div>
+
+        <!-- Step 7 -->
+        <div class="wf-card wf-highlight">
+            <div class="wf-badge">07</div>
+            <div class="wf-icon"><i class="fas fa-pen-nib"></i></div>
+            <h3>Manuscript &amp; Mechanisms</h3>
+            <p>Scientific manuscript preparation &amp; graphical mechanism illustration.</p>
+        </div>
     </div>
-        <i class="fas fa-arrow-right pipeline-arrow"></i>
-    <div class="pipeline-step">
-        <i class="fas fa-microscope"></i>
-        <span>In Vitro &amp; In Vivo<br>Bioassays</span>
-    </div>
-    <i class="fas fa-arrow-right pipeline-arrow"></i>
-    <div class="pipeline-step">
-        <i class="fas fa-laptop-code"></i>
-        <span>Docking &amp; Network<br>Pharmacology</span>
-    </div>
-    <i class="fas fa-arrow-right pipeline-arrow"></i>
-    <div class="pipeline-step">
-        <i class="fas fa-file-alt"></i>
-        <span>Scientific<br>Publication</span>
-    </div>
-</div>
 </section>
+
+<!-- Inline CSS for Workflow (Safe: won't break your existing style.css) -->
+<style>
+.wf-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 15px;
+}
+.wf-card {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #005f73;
+    border-radius: 12px;
+    padding: 22px 18px 18px 18px;
+    box-shadow: 0 4px 12px rgba(0, 95, 115, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.wf-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0, 95, 115, 0.14);
+}
+.wf-highlight {
+    border-top-color: #0a9396;
+    background: #f0f9fa;
+}
+.wf-badge {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #005f73;
+    background: #e6f4f6;
+    padding: 2px 8px;
+    border-radius: 20px;
+}
+.wf-icon {
+    font-size: 1.4rem;
+    color: #005f73;
+    margin-bottom: 10px;
+}
+.wf-card h3 {
+    margin: 0 0 6px 0;
+    font-size: 1rem;
+    color: #1e293b;
+}
+.wf-card p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #475569;
+    line-height: 1.45;
+}
+</style>
     
 <section id="publications">
             <h2>Publications</h2>
