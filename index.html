@@ -394,107 +394,158 @@ style="width: 200px; height: 200px; border-radius: 50%; border: 4px solid white;
                         <span>English (Academic)</span>
                     </div>
                 </div>
-
             </div>
         </section>
 
-        <section id="certificates">
-            <h2>Certificates & Training</h2>
-            
-            <div class="certificates-grid">
-                
-                <div class="certificate-card">
-                    <h3>Molecular Dynamics Simulation</h3>
-                    <p>BioLuster Research Center Ltd. • Dec 2025</p>
-                    <a href="cert-molecular.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <!-- === CATEGORIZED CERTIFICATES SECTION === -->
+<section id="certificates">
+    <h2>Certificates &amp; Training</h2>
 
-                <div class="certificate-card">
-                    <h3>Lipidomics for AMR Mechanisms</h3>
-                    <p>Chemistry World Webinars • Oct 2025</p>
-                    <a href="cert-lipidomics.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+    <!-- Filter Buttons -->
+    <div class="cert-filter-bar">
+        <button class="cert-filter-btn active" onclick="filterCerts('all', this)">All (15)</button>
+        <button class="cert-filter-btn" onclick="filterCerts('comp', this)">Computational &amp; Data (6)</button>
+        <button class="cert-filter-btn" onclick="filterCerts('research', this)">Research &amp; Grants (7)</button>
+        <button class="cert-filter-btn" onclick="filterCerts('tools', this)">AI &amp; Tools (2)</button>
+    </div>
 
-                <div class="certificate-card">
-                    <h3>Statistical Thinking</h3>
-                    <p>ResearchOrbit • Oct 2025</p>
-                    <a href="cert-stat-thinking.jpg" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+    <div class="certificates-grid" id="certGrid">
 
-                <div class="certificate-card">
-                    <h3>Data & Decision Science</h3>
-                    <p>ResearchOrbit • Sep 2025</p>
-                    <a href="cert-data-decision.jpg" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <!-- Computational, Pharma & Data Analysis -->
+        <div class="certificate-card" data-category="comp">
+            <h3>Molecular Dynamics Simulation</h3>
+            <p>BioLuster Research Center Ltd. • Dec 2025</p>
+            <a href="cert-molecular-dynamic-simulations.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>Scopus Advanced Search</h3>
-                    <p>Elsevier • Sep 2025</p>
-                    <a href="cert-scopus.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <div class="certificate-card" data-category="comp">
+            <h3>Lipidomics for AMR Mechanisms</h3>
+            <p>Chemistry World Webinars • Oct 2025</p>
+            <a href="cert-lipidomics.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>Research Publication</h3>
-                    <p>ResearchOrbit • Sep 2025</p>
-                    <a href="cert-research-pub.jpg" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <div class="certificate-card" data-category="comp">
+            <h3>Statistical Thinking</h3>
+            <p>ResearchOrbit • Oct 2025</p>
+            <a href="cert-stat-thinking.png" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>Identifying Research Gaps</h3>
-                    <p>Researcher Academy (Elsevier) • Sep 2025</p>
-                    <a href="cert-gaps.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <div class="certificate-card" data-category="comp">
+            <h3>Data &amp; Decision Science</h3>
+            <p>ResearchOrbit • Sep 2025</p>
+            <a href="cert-data-decision.png" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>Gen AI in Research</h3>
-                    <p>Researcher Academy (Elsevier) • Sep 2025</p>
-                    <a href="cert-ai.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <div class="certificate-card" data-category="comp">
+            <h3>Pharma Product Development</h3>
+            <p>Pharma Lesson Masterclass • Sep 2025</p>
+            <a href="cert-pharma.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>Grant Applications: Funder Perspective</h3>
-                    <p>Researcher Academy (Elsevier) • Sep 2025</p>
-                    <a href="cert-grant-tips.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <div class="certificate-card" data-category="comp">
+            <h3>SPSS for Data-Driven Decisions</h3>
+            <p>SUST Data Science Club • Mar 2025</p>
+            <a href="cert-spss.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>Grant Success with Funding Institutional</h3>
-                    <p>Researcher Academy (Elsevier) • Sep 2025</p>
-                    <a href="cert-grant-success.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <!-- Research, Writing & Grant Proposals -->
+        <div class="certificate-card" data-category="research">
+            <h3>Scopus Advanced Search</h3>
+            <p>Elsevier • Sep 2025</p>
+            <a href="cert-scopus.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>Crafting Award-Winning Proposals</h3>
-                    <p>Researcher Academy (Elsevier) • Sep 2025</p>
-                    <a href="cert-proposals.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <div class="certificate-card" data-category="research">
+            <h3>Research Publication</h3>
+            <p>ResearchOrbit • Sep 2025</p>
+            <a href="cert-research-pub.png" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>Pharma Product Development</h3>
-                    <p>Pharma Lesson Masterclass • Sep 2025</p>
-                    <a href="cert-pharma.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <div class="certificate-card" data-category="research">
+            <h3>Identifying Research Gaps</h3>
+            <p>Researcher Academy (Elsevier) • Sep 2025</p>
+            <a href="identify-research-gaps-certificate.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>Microsoft Word & Excel (EDGE)</h3>
-                    <p>Bangladesh Computer Council • May 2025</p>
-                    <a href="cert-edge.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <div class="certificate-card" data-category="research">
+            <h3>Grant Applications: Funder Perspective</h3>
+            <p>Researcher Academy (Elsevier) • Sep 2025</p>
+            <a href="tips-writing-grant-applications-funder-perspective-certificate.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>SPSS for Data-Driven Decisions</h3>
-                    <p>SUST Data Science Club • Mar 2025</p>
-                    <a href="cert-spss.pdf" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <div class="certificate-card" data-category="research">
+            <h3>Grant Success with Funding Institutional</h3>
+            <p>Researcher Academy (Elsevier) • Sep 2025</p>
+            <a href="unlocking-grant-success-funding-institutional-certificate.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-                <div class="certificate-card">
-                    <h3>Article Writing & Computational Study</h3>
-                    <p>BioLuster Research Center • Jan 2024</p>
-                    <a href="cert-article.jpg" target="_blank" class="cert-btn">View Certificate</a>
-                </div>
+        <div class="certificate-card" data-category="research">
+            <h3>Crafting Award-Winning Proposals</h3>
+            <p>Researcher Academy (Elsevier) • Sep 2025</p>
+            <a href="unlocking-opportunities-crafting-award-winning-proposals-certificate.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
 
-            </div>
-        </section>
+        <div class="certificate-card" data-category="research">
+            <h3>Article Writing &amp; Computational Study</h3>
+            <p>BioLuster Research Center • Jan 2024</p>
+            <a href="cert-article.jpg" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
+
+        <!-- AI & Productivity Tools -->
+        <div class="certificate-card" data-category="tools">
+            <h3>Gen AI in Research</h3>
+            <p>Researcher Academy (Elsevier) • Sep 2025</p>
+            <a href="gen-ai-use-research-workflow-certificate.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
+
+        <div class="certificate-card" data-category="tools">
+            <h3>Microsoft Word &amp; Excel (EDGE)</h3>
+            <p>Bangladesh Computer Council • May 2025</p>
+            <a href="cert-edge.pdf" target="_blank" class="cert-btn">View Certificate</a>
+        </div>
+
+    </div>
+</section>
+
+<style>
+.cert-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.cert-filter-btn {
+    padding: 8px 16px;
+    border-radius: 25px;
+    border: 1px solid #005f73;
+    background: #ffffff;
+    color: #005f73;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+.cert-filter-btn:hover,
+.cert-filter-btn.active {
+    background: #005f73;
+    color: #ffffff;
+}
+</style>
+
+<script>
+function filterCerts(category, btn) {
+    document.querySelectorAll('.cert-filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    document.querySelectorAll('#certGrid .certificate-card').forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+            card.style.display = 'flex';
+        } else {
+            card.style.display = 'none';
+        }
+    });
+}
+</script>
 
        <section id="contact">
             <div class="contact-layout">
