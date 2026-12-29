@@ -43,11 +43,11 @@
         <div class="bar"></div>
         <div class="bar"></div>
     </div>
-
+    <!--nav_menu-->
     <ul class="nav-links">
         <li><a href="#about" onclick="toggleMenu()">About</a></li>
         <li><a href="#publications" onclick="toggleMenu()">Publications</a></li>
-        <li><a href="#illustrations">Illustrations</a></li>
+        <li><a href="#illustrations" onclick="toggleMenu()">Illustrations</a></li>
         <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
         <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
         <li><a href="#certificates" onclick="toggleMenu()">Certificates</a></li>
@@ -344,18 +344,19 @@ style="width: 200px; height: 200px; border-radius: 50%; border: 4px solid white;
             <img src="10.1002-cns.71301Figurecns71301fig0006_LLM.jpg" alt="Proposed GABAergic mechanism of Lenalidomide" class="pub-image illus-img">
             <div class="illus-caption">
                 <h3>Putative GABAergic Mechanism of Lenalidomide</h3>
-                <p>Published in <em>CNS Neuroscience &amp; Therapeutics</em> (2026) • Open Access (CC BY)[cite: 1, 12]</p>
+                <p>Published in <em>CNS Neuroscience &amp; Therapeutics</em> (2026) • Open Access (CC BY)</p>
             </div>
         </div>
-        <!--Figur NARINGENIN-->
-         <div class="illus-card">
+
+        <!-- Figure NARINGENIN -->
+        <div class="illus-card">
             <img src="10.1002-open.202500114Figureopen442fig0005_NAR.jpg" alt="Proposed GABAergic mechanism of Naringenin" class="pub-image illus-img">
             <div class="illus-caption">
                 <h3>Possible GABAergic Mechanism of Naringenin</h3>
                 <p>Published in <em>ChemistryOpen</em> (2025) • Open Access</p>
             </div>
         </div>
-                
+    </div> 
 </section>
     
         <section id="projects">
@@ -643,6 +644,15 @@ document.querySelectorAll('.pub-image').forEach(function(img) {
     });
 });
 </script>
-    
+</div>
+
+<script>
+function toggleMenu() {
+    var nav = document.querySelector('.nav-links');
+    if (nav) {
+        nav.classList.toggle('active');
+    }
+}
+</script>    
 </body>
 </html>
